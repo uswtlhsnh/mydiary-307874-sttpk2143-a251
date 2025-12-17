@@ -1,0 +1,42 @@
+name: mydiary
+description: "A new Flutter project."
+publish_to: 'none' 
+
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.2       # Local Database
+  path: ^1.9.0          # Path helper
+  path_provider: ^2.1.5 # Internal storage access
+  shared_preferences: ^2.5.3 # For extra settings (optional but good)
+  image_picker: ^1.2.0  # Pick images
+  image_cropper: ^11.0.0 # Crop images (from your package list)
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.13.1"
+  flutter_native_splash: "^2.3.1"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/mydiary_logo.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#F48FB1"          
+  image: "assets/images/mydiary_logo.png"
+
+flutter:
+  uses-material-design: true
+
+assets:
+    - assets/images/
